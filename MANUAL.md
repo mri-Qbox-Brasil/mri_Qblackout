@@ -21,7 +21,6 @@ Caixa de fusíveis interativa que derruba a energia da cidade por um tempo deter
 |---|---|---|
 | `qb-core` | Sim | Framework base e notificações |
 | `qb-target` | Sim | Declarado em `dependencies` do `fxmanifest.lua`. Cria a box zone da caixa de fusíveis |
-| `PolyZone` | Sim | Carregado via `@PolyZone/client.lua` e `@PolyZone/BoxZone.lua` nos `shared_scripts` |
 | `qb-weathersync` | Sim | O servidor chama `exports["qb-weathersync"]:setBlackout()`. Sem ele o blackout não acontece |
 
 ---

@@ -5,7 +5,6 @@ Configurable simple blackout script for QB-Core, first ever resource I have made
 If you have an inqueries please message me on discord :) sam7870
 ## Dependencies
 
-[Polyzone](https://github.com/mkafrin/PolyZone)
 
 [QB Target](https://github.com/qbcore-framework/qb-target)
 
